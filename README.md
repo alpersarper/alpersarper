@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=alpersarper&label=Profile%20views&color=0e75b6&style=flat" alt="alpersarper" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=alpersarper" alt="alpersarper" /></a> </p>
-
 - 📫 How to reach me **alpersarper.dev@gmail.com**
 
 - 📄 Know about my experiences [https://raw.githubusercontent.com/alpersarper/alpersarper-cv/main/examples/latest-exportable-resumes/ALPERSARPER-CV-2026-EN.pdf](https://raw.githubusercontent.com/alpersarper/alpersarper-cv/main/examples/latest-exportable-resumes/ALPERSARPER-CV-2026-EN.pdf)
