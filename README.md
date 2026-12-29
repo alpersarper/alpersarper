@@ -6,6 +6,8 @@ I work on software that manages power plants and calculates battery investments.
 
 I'm interested in how AI agents are changing the frontend, especially generative UI: interfaces that are created on the fly for what the user needs. I'm looking for projects in this area to contribute to, open source ones included. If you have one, [write to me](mailto:hello@alpersarper.dev).
 
+**Tech I use:** React, Next.js, TypeScript, Node.js, Python (Django), .NET Core, PostgreSQL. For AI agents: LangGraph, RAG and MCP.
+
 ### How I work
 
 AI agents write most of my code now. I'm trying to build what people have started to call an agent factory: a workflow where agents make decisions the way I would, and the work goes on without me having to operate it 24/7.
@@ -20,3 +22,5 @@ The agent that wrote the code never approves it, and nothing goes live without m
 You can find more about my work and projects on [alpersarper.dev](https://alpersarper.dev).
 
 [CV](https://alpersarper.dev/resume/alper-sarper-resume-en.pdf) · [LinkedIn](https://www.linkedin.com/in/alpersarper) · [hello@alpersarper.dev](mailto:hello@alpersarper.dev)
+
+![Profile views](https://komarev.com/ghpvc/?username=alpersarper&label=Profile%20views&color=0e75b6&style=flat)
