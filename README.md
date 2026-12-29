@@ -19,6 +19,8 @@ The agent that wrote the code never approves it, and nothing goes live without m
 - **[UI Flow Studio](https://github.com/alpersarper/ui-flow-studio)** helps you design a feature's screens before writing any code. It lists the states each screen needs, such as loading, empty and error, marks the ones nobody has decided on, and lets you play the flow with delays and failures. The result is a packet that a developer or a coding agent can build from. It's an early prototype.
 - **[Ingot](https://github.com/alpersarper/ingot)** turns UI components captured from different sites into one design kit, and exports it in a form an LLM can build with. It's a working prototype, paused for now.
 
+<a href="https://alpersarper.dev"><img src="assets/home.svg" width="556" alt="Three small agents build an interface while I sit at my desk, until my cat Momo knocks it all down"></a>
+
 You can find more about my work and projects on [alpersarper.dev](https://alpersarper.dev).
 
 [CV](https://alpersarper.dev/resume/alper-sarper-resume-en.pdf) · [LinkedIn](https://www.linkedin.com/in/alpersarper) · [hello@alpersarper.dev](mailto:hello@alpersarper.dev)
